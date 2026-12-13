@@ -69,3 +69,4 @@ Yes, set the number of processes under Parallel > Set Process Options before ini
 Siemens, Simcenter, and Star CCM Plus are trademarks of Siemens AG. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Siemens.
 
 <!-- m:369d4c05f2 -->
+
